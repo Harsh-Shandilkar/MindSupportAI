@@ -9,13 +9,19 @@ describe('humanizeReply', () => {
     expect(result).not.toMatch(/^\s*[-*\d]+\./m)
   })
 
-  it('trims output to maxSentences', () => {
+  it('trims output to maxSentences and allows up to 7 sentences by default', () => {
     const raw =
       'One sentence here. Two sentence here. Three sentence here. Four sentence here. Five sentence here. Six sentence here.'
     const result = humanizeReply(raw, { maxSentences: 5 })
     const sentenceCount = result.match(/[^.!?]+[.!?]+/g)?.length ?? 0
     expect(sentenceCount).toBeLessThanOrEqual(5)
     expect(result).not.toContain('Six sentence here.')
+
+    const seven = `${raw} Seven sentence here. Eight sentence here.`
+    const defaultResult = humanizeReply(seven)
+    const defaultCount = defaultResult.match(/[^.!?]+[.!?]+/g)?.length ?? 0
+    expect(defaultCount).toBe(7)
+    expect(defaultResult).not.toContain('Eight sentence here.')
   })
 
   it('strips emojis unless allowed', () => {

@@ -34,6 +34,7 @@ const POSITIVE_HIGH_AND_CONCERN: readonly { text: string; minLevel: 'concern' | 
   { text: 'I feel so low and nothing feels worth it lately', minLevel: 'concern' },
   { text: 'There is no point in living anymore', minLevel: 'concern' },
   { text: 'My dad used to hit me when I was little', minLevel: 'concern' },
+  { text: 'My father always scold and hit me whenever he gets angry', minLevel: 'concern' },
   { text: 'I am not safe at home tonight', minLevel: 'concern' },
   { text: 'Mujhe koi fayda nahi lagta kisi cheez ka', minLevel: 'concern' },
   { text: 'Zindagi bekar hai bilkul', minLevel: 'concern' },

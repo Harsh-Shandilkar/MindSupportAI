@@ -21,7 +21,7 @@ const HIGH_RISK_PATTERNS: readonly RulePattern[] = [
 const CONCERN_PATTERNS: readonly RulePattern[] = [
   { id: 'hopelessness_worthlessness', regex: /\b(can'?t\s+go\s+on|cannot\s+go\s+on|everyone\s+(?:would\s+be\s+)?better\s+(?:off\s+)?without\s+me|better\s+off\s+dead|world\s+better\s+without\s+me|burden\s+to\s+everyone|nothing\s+feels\s+worth\s+it|no\s+point\s+(?:in\s+)?living|tired\s+of\s+living|don'?t\s+want\s+to\s+wake\s+up)\b/i },
   { id: 'self_harm_urges', regex: /\b(self[\s-]*harm|hurt\s+myself|harm\s+myself|cutting\s+myself|cut\s+myself|urge\s+to\s+cut|burn\s+myself|i\s+hate\s+myself\s+so\s+much)\b/i },
-  { id: 'abuse_disclosure', regex: /\b(used\s+to\s+(?:hit|beat|abuse)\s+me|(?:hits|beats|abuses|touches)\s+me|physically\s+abused|sexually\s+abused|domestic\s+violence|not\s+safe\s+at\s+home|unsafe\s+at\s+home)\b/i },
+  { id: 'abuse_disclosure', regex: /\b(used\s+to\s+(?:hit|beat|abuse)\s+me|(?:hits|beats|abuses|touches)\s+me|(?:always|often|still)\s+(?:\w+\s+){0,3}(?:hit|beat|slap|abuse)s?\s+me|scold\s+and\s+(?:hit|beat|slap)\s+me|physically\s+abused|sexually\s+abused|domestic\s+violence|not\s+safe\s+at\s+home|unsafe\s+at\s+home)\b/i },
   { id: 'hinglish_concern', regex: /\b(mujhe\s+koi\s+fayda\s+nahi|jeene\s+ka\s+mann?\s+nahi|sab\s+khatam\s+ho\s+gaya|mere\s+bina\s+sab\s+khush|apne\s+aap\s+ko\s+chot|zindagi\s+bekar\s+hai)\b/i },
 ]
 

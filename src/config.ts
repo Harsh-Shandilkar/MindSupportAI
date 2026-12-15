@@ -27,7 +27,7 @@ export const CONFIG: AppConfig = {
   temperature: 0.7,
   maxOutputTokens: 1024,
   maxHistoryTurns: 12,
-  maxReplySentences: 5,
+  maxReplySentences: 7,
   maxInputChars: 2_000,
   maxSummaryWords: 80,
   topKnowledgeCards: 3,
