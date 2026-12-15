@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+bp_modules/
+
+# Build & generated files
+dist/
+.botpress/
+*.tsbuildinfo
+
+# Secrets & local environment
+.env
+.env*
+.botpresshome*
+
+# OS / Editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+{
+  "name": "@bp-templates/empty-bot",
+  "scripts": {
+    "check:type": "tsc --noEmit"
+  },
+  "private": true,
+  "dependencies": {
+    "@botpress/client": "2.15.0",
+    "@botpress/sdk": "7.2.16"
+  },
+  "devDependencies": {
+    "@types/node": "^22.16.4",
+    "typescript": "^6.0.0"
+  },
+  "bpDependencies": {
+    "chat": "integration:chat@1.0.0"
+  }
+}
