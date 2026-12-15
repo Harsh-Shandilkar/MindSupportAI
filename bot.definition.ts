@@ -1,5 +1,6 @@
 import { BotDefinition, z } from '@botpress/sdk'
 import chat from './bp_modules/chat'
+import webchat from './bp_modules/webchat'
 
 export const ConversationSessionSchema = z.object({
   history: z.array(
@@ -37,4 +38,17 @@ export default new BotDefinition({
 }).addIntegration(chat, {
   enabled: true,
   configuration: {},
+}).addIntegration(webchat, {
+  enabled: true,
+  configuration: {
+    botDisplayName: 'MindSupport AI',
+    botDescription:
+      'Calm, supportive AI listening companion (not a therapist or doctor). India helpline: Tele-MANAS 14416.',
+    botComposerPlaceholder: 'Share what is on your mind (English or Hinglish)...',
+    primaryColor: '#2f6f5e',
+    themeMode: 'light',
+    variant: 'soft',
+    storageLocation: 'sessionStorage',
+    footer: 'AI support only, not medical care. Urgent India help: Tele-MANAS 14416 | 112',
+  },
 })
