@@ -157,17 +157,27 @@ export async function generateReply(request: GenerateReplyRequest): Promise<Gene
     return { ok: false, reason: 'missing_api_key' }
   }
 
-  // 1. Try primary Google AI Studio endpoint with ?key= (supports both AIza... and AQ.Ab8... keys)
-  const primaryUrl = buildGenerateUrl(CONFIG.geminiApiBaseUrl, CONFIG.geminiModel, apiKey)
-  let lastResult = await callGeminiEndpoint(primaryUrl, request)
-  if (lastResult.ok) {
-    return lastResult
+  // 1. Try primary + fallback models on Google AI Studio endpoint (?key= supports AIza... & AQ.Ab8...)
+  let lastResult: GenerateReplyResult & { readonly retryable?: boolean } = {
+    ok: false,
+    reason: 'network_error',
   }
 
-  // 2. If 404 on AI Studio, discover an active Flash model dynamically via ListModels
+  for (const model of [CONFIG.geminiModel, ...CONFIG.geminiFallbackModels]) {
+    const url = buildGenerateUrl(CONFIG.geminiApiBaseUrl, model, apiKey)
+    lastResult = await callGeminiEndpoint(url, request)
+    if (lastResult.ok) {
+      return lastResult
+    }
+    if (lastResult.reason !== 'http_error' || lastResult.status !== 404) {
+      break
+    }
+  }
+
+  // 2. If all configured models returned 404 on AI Studio, try dynamic ListModels discovery
   if (lastResult.reason === 'http_error' && lastResult.status === 404) {
     const discovered = await discoverFlashModel(apiKey)
-    if (discovered && discovered !== CONFIG.geminiModel) {
+    if (discovered && ![CONFIG.geminiModel, ...CONFIG.geminiFallbackModels].includes(discovered)) {
       const discoveredUrl = buildGenerateUrl(CONFIG.geminiApiBaseUrl, discovered, apiKey)
       const discoveredResult = await callGeminiEndpoint(discoveredUrl, request)
       if (discoveredResult.ok) {
@@ -197,6 +207,7 @@ export async function generateReply(request: GenerateReplyRequest): Promise<Gene
   }
 
   // 4. Bounded retry on transient 429 / 5xx / network errors
+  const primaryUrl = buildGenerateUrl(CONFIG.geminiApiBaseUrl, CONFIG.geminiModel, apiKey)
   for (let attempt = 0; attempt < CONFIG.llmMaxRetries; attempt++) {
     if (!lastResult.retryable) {
       break

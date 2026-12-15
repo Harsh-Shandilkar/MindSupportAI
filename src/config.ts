@@ -18,8 +18,8 @@ export interface AppConfig {
 
 export const CONFIG: AppConfig = {
   llmProvider: 'gemini',
-  geminiModel: 'gemini-2.5-flash',
-  geminiFallbackModels: ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-flash-latest'],
+  geminiModel: 'gemini-3.5-flash-lite',
+  geminiFallbackModels: ['gemini-3.8-flash', 'gemini-flash-latest', 'gemini-3.5-flash'],
   geminiApiBaseUrl: 'https://generativelanguage.googleapis.com/v1beta',
   geminiVertexBaseUrl: 'https://aiplatform.googleapis.com/v1/publishers/google',
   llmTimeoutMs: 15_000,
