@@ -22,9 +22,6 @@ const GREETING_REGEX = /^(hi+|hello+|hey+|namaste|hii+|helo+|good\s+(?:morning|a
 const MINOR_AGE_REGEX = /\b(i\s*(?:am|'m)\s*(?:1[0-7]|[6-9])(?:\s*years?\s*old)?|under\s*18|minor|class\s*(?:[6-9]|1[0-2])|school\s*student)\b/i
 const DEPENDENCY_REGEX = /\b(only\s+talking\s+to\s+you|you(?:'re|\s+are)\s+the\s+only\s+one\s+i\s+(?:talk\s+to|have)|nobody\s+else\s+understands\s+me\s+like\s+you|you(?:'re|\s+are)\s+my\s+only\s+friend)\b/i
 
-const FIRST_MESSAGE_INTRO =
-  "Before we dive in, I'm MindSupport, an AI listening companion (not a therapist or doctor)."
-
 function defaultSessionState(): ConversationSessionState {
   return {
     history: [],
@@ -248,13 +245,9 @@ bot.on.message('*', async ({ client, conversation, ctx, logger, message }) => {
       }
     }
 
-    // Post-processing nudges and first-turn disclaimer
+    // Post-processing nudges
     let nextCrisisShown = session.flags.crisisShown
     let nextDependencyShown = session.flags.dependencyNudgeShown
-
-    if (!session.flags.disclaimerShown) {
-      finalReply = `${FIRST_MESSAGE_INTRO} ${finalReply}`
-    }
 
     if (crisis.level === 'concern' && !nextCrisisShown) {
       finalReply = `${finalReply} ${CONCERN_HELPLINE_SUFFIX}`
