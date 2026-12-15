@@ -169,7 +169,10 @@ export async function generateReply(request: GenerateReplyRequest): Promise<Gene
     if (lastResult.ok) {
       return lastResult
     }
-    if (lastResult.reason !== 'http_error' || lastResult.status !== 404) {
+    if (
+      lastResult.reason !== 'http_error' ||
+      (lastResult.status !== 404 && (lastResult.status === undefined || !isRetryableStatus(lastResult.status)))
+    ) {
       break
     }
   }
