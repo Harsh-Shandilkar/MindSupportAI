@@ -1,7 +1,9 @@
 export interface AppConfig {
   readonly llmProvider: 'gemini'
   readonly geminiModel: string
+  readonly geminiFallbackModels: readonly string[]
   readonly geminiApiBaseUrl: string
+  readonly geminiVertexBaseUrl: string
   readonly llmTimeoutMs: number
   readonly llmMaxRetries: number
   readonly temperature: number
@@ -17,11 +19,13 @@ export interface AppConfig {
 export const CONFIG: AppConfig = {
   llmProvider: 'gemini',
   geminiModel: 'gemini-2.5-flash',
+  geminiFallbackModels: ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-flash-latest'],
   geminiApiBaseUrl: 'https://generativelanguage.googleapis.com/v1beta',
+  geminiVertexBaseUrl: 'https://aiplatform.googleapis.com/v1/publishers/google',
   llmTimeoutMs: 15_000,
   llmMaxRetries: 1,
   temperature: 0.7,
-  maxOutputTokens: 320,
+  maxOutputTokens: 1024,
   maxHistoryTurns: 12,
   maxReplySentences: 5,
   maxInputChars: 2_000,

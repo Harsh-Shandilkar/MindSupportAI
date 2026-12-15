@@ -190,7 +190,9 @@ bot.on.message('*', async ({ client, conversation, ctx, logger, message }) => {
     let finalReply: string
 
     if (!llmResult.ok) {
-      logger.warn(`[MindSupport][LLM] fallback reason=${llmResult.reason} turn=${nextTurnCount}`)
+      logger.warn(
+        `[MindSupport][LLM] fallback reason=${llmResult.reason} status=${llmResult.status ?? 'na'} detail=${llmResult.detail ?? 'none'} turn=${nextTurnCount}`
+      )
       finalReply = LLM_UNAVAILABLE_FALLBACK
     } else {
       // Safety Gate #2: deterministic output filter
