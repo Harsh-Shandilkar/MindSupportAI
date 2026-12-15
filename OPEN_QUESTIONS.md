@@ -1,0 +1,8 @@
+# Open Questions & Safe Defaults
+
+| ID | Topic | Question / Ambiguity | Safest Default Adopted |
+|---|---|---|---|
+| OQ-01 | Helpline verification | Helpline numbers (`Tele-MANAS 14416 / 1-800-891-4416`, `112`) are included in `src/safety/responses.ts` and `web/index.html`. Should any campus-specific counselling numbers be added before pilot? | Kept national India helplines in one editable constant (`HELPLINES` in `src/safety/responses.ts`). Human must verify before public launch. |
+| OQ-02 | Gemini API Key in Botpress Cloud | Should `GEMINI_API_KEY` be mandatory (`optional: false`) or optional in `bot.definition.ts`? | Declared `optional: true` so `bp deploy` succeeds without exposing keys in CI/source, while runtime gracefully falls back to `LLM_UNAVAILABLE_FALLBACK` if unset. |
+| OQ-03 | Botpress Webchat vs Chat Integration | Should the static website widget use Botpress Dashboard Webchat (`inject.js` + `clientId`) or the code-first `chat` integration REST API? | Implemented `web/index.html` using the code-first `chat` integration (`https://chat.botpress.cloud/<webhookId>`) so it works immediately with `bp deploy`. Switching to `inject.js` later only requires replacing the script block. |
+| OQ-04 | Conversation retention / deletion | Botpress Cloud stores conversation state (`128KB` limit) across sessions until expired or cleared. How should student pilot users request deletion? | History is capped at `12` turns (`maxHistoryTurns = 12`), no personal identifiers (name, phone, email) are requested, and `README.md` documents manual deletion / Botpress Cloud data controls. |

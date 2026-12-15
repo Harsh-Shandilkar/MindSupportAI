@@ -1,0 +1,317 @@
+[
+  {
+    "id": "breathing-box",
+    "tags": ["anxiety", "panic", "overwhelm", "exam", "breathing"],
+    "title": "Slow Box Breathing",
+    "body": "When stress speeds up your heart, slowing your breath tells your body you are safe. Breathe in gently for 4 counts, hold softly for 4 counts, breathe out slowly for 4 counts, and pause for 4 counts. Repeating that four times can settle a racing chest without forcing anything.",
+    "source": "Own words inspired by public NHS breathing guides"
+  },
+  {
+    "id": "breathing-extended-exhale",
+    "tags": ["anxiety", "panic", "sleep", "breathing"],
+    "title": "Longer Exhale Reset",
+    "body": "Making your exhale slightly longer than your inhale activates your body's calming response. Try breathing in through your nose for 4 seconds and letting the air out through your mouth for 6 seconds. Even five slow rounds can ease tightness in your chest or shoulders.",
+    "source": "Own words inspired by public NHS relaxation guidance"
+  },
+  {
+    "id": "breathing-physiological-sigh",
+    "tags": ["panic", "overwhelm", "stress", "breathing"],
+    "title": "Double Inhale Sigh",
+    "body": "If you feel sudden tension or like you cannot catch a full breath, try taking one deep inhale through your nose, adding a tiny extra sip of air at the top, and letting out one long, loose sigh. Doing this two or three times helps release built-up tightness quickly.",
+    "source": "Own words based on general stress-physiology education"
+  },
+  {
+    "id": "grounding-54321",
+    "tags": ["anxiety", "panic", "overwhelm", "childhood", "grounding"],
+    "title": "5-4-3-2-1 Sensory Grounding",
+    "body": "When thoughts spiral or old memories feel too close, bring your attention back to the room around you. Quietly notice 5 things you can see, 4 things you can touch, 3 sounds you can hear, 2 things you can smell, and 1 thing you can taste. Going slowly reminds your mind that you are here in the present moment.",
+    "source": "Own words inspired by public grounding exercises"
+  },
+  {
+    "id": "grounding-feet-floor",
+    "tags": ["panic", "childhood", "trauma", "grounding"],
+    "title": "Feet on the Floor Anchor",
+    "body": "Press both feet flat onto the floor and notice the solid weight holding you up. Let your hands rest on your lap or hold a warm mug, focusing only on temperature and texture. You do not have to sort out everything in your head while simply sitting safely in this minute.",
+    "source": "Own words inspired by trauma-informed grounding principles"
+  },
+  {
+    "id": "grounding-cold-water",
+    "tags": ["panic", "overwhelm", "anger", "grounding"],
+    "title": "Cool Water Reset",
+    "body": "Splashing cool water on your face or holding a cool glass against your palms gives your nervous system a gentle, immediate shift in sensation. Pair that coolness with one slow breath out and name the day and place you are in right now.",
+    "source": "Own words based on general grounding self-help"
+  },
+  {
+    "id": "grounding-object-focus",
+    "tags": ["anxiety", "overwhelm", "grounding"],
+    "title": "One-Object Focus",
+    "body": "Pick up any ordinary item nearby, like a pen, keyring, or cloth. Spend thirty seconds noticing its exact colour, weight, edges, and temperature as if describing it to someone who has never seen it. Giving your brain one concrete task interrupts anxious looping.",
+    "source": "Own words inspired by public mindfulness leaflets"
+  },
+  {
+    "id": "sleep-wind-down",
+    "tags": ["sleep", "anxiety", "overwhelm", "exam"],
+    "title": "15-Minute Screen-Free Wind-Down",
+    "body": "A busy mind rarely switches straight from studying or scrolling into deep sleep. Dim the lights for the last 15 minutes before bed and do something low-key like stretching, listening to calm audio, or washing your face. Treat it as a gentle buffer rather than a strict rule.",
+    "source": "Own words inspired by public NHS sleep hygiene advice"
+  },
+  {
+    "id": "sleep-brain-dump",
+    "tags": ["sleep", "anxiety", "exam", "journaling"],
+    "title": "Bedtime Worry Parking",
+    "body": "If worries replay the moment your head hits the pillow, keep a small notepad beside your bed. Write down the top two or three things spinning in your mind and add one tiny time tomorrow when you will look at them. Getting them onto paper tells your brain it does not have to guard them overnight.",
+    "source": "Own words inspired by public CBT-I sleep leaflets"
+  },
+  {
+    "id": "sleep-awake-rule",
+    "tags": ["sleep", "insomnia", "overwhelm"],
+    "title": "Stepping Out When Sleep Won't Come",
+    "body": "Tossing and turning for hours can make your bed feel like a place of frustration. If you have been wide awake for about 20 minutes, sit up in dim light and read something calm or listen to soft sound until your eyelids feel heavy again. Returning to bed sleepy helps rebuild a peaceful link with sleep.",
+    "source": "Own words inspired by public sleep self-help guides"
+  },
+  {
+    "id": "sleep-consistent-wake",
+    "tags": ["sleep", "low_mood", "routine"],
+    "title": "Gentle Wake-Time Anchor",
+    "body": "Even after a rough night, waking up around a similar time and getting a few minutes of natural morning light helps reset your body clock. If you feel exhausted, keep the morning light and gentle rather than punishing yourself for poor sleep.",
+    "source": "Own words inspired by public NHS sleep tips"
+  },
+  {
+    "id": "sleep-caffeine-cutoff",
+    "tags": ["sleep", "exam", "anxiety"],
+    "title": "Afternoon Chai or Coffee Check",
+    "body": "Late-afternoon tea, coffee, or energy drinks can quietly linger in your system and feed racing thoughts at night. Shifting caffeine to earlier in the day and switching to warm water or herbal tea after mid-afternoon often makes settling down noticeably easier.",
+    "source": "Own words inspired by public health sleep advice"
+  },
+  {
+    "id": "journaling-freewrite",
+    "tags": ["journaling", "overwhelm", "low_mood", "stress"],
+    "title": "Five-Minute Unfiltered Dump",
+    "body": "Set a timer for five minutes and write whatever is in your head without worrying about grammar, neatness, or making sense. You do not even have to keep the page afterward. Letting tangled thoughts leave your head often makes them feel a little less loud.",
+    "source": "Own words based on general expressive journaling"
+  },
+  {
+    "id": "journaling-three-lines",
+    "tags": ["journaling", "low_mood", "routine"],
+    "title": "Three-Line Evening Check-In",
+    "body": "When full journaling feels exhausting, write just three short lines: one thing that felt heavy today, one thing you got through, and one small comfort for tonight. Keeping it tiny makes it realistic on low-energy days.",
+    "source": "Own words based on reflective self-help practices"
+  },
+  {
+    "id": "journaling-unsent-letter",
+    "tags": ["family", "conflict", "childhood", "journaling"],
+    "title": "Unsent Letter Exercise",
+    "body": "When feelings toward a parent, friend, or past situation feel knotted up inside, writing a letter you never plan to send can give your voice a safe outlet. Say what hurt or what you wished was different, then tuck the note away or tear it up when you feel done.",
+    "source": "Own words based on general reflective writing"
+  },
+  {
+    "id": "activation-tiny-step",
+    "tags": ["low_mood", "motivation", "overwhelm", "routine"],
+    "title": "The Two-Minute Micro-Step",
+    "body": "When low mood drains your energy, big to-do lists can freeze you in place. Pick one task so small it feels almost silly, like drinking a glass of water, opening a curtain, or reading one paragraph, and stop after two minutes if you want. Small movement often softens the weight of inertia.",
+    "source": "Own words inspired by WHO Doing What Matters / behavioural activation"
+  },
+  {
+    "id": "activation-pleasure-mastery",
+    "tags": ["low_mood", "loneliness", "routine"],
+    "title": "One Comfort and One Small Win",
+    "body": "On heavy days, try balancing one tiny comforting activity—like listening to a favourite song or sitting in sunlight—with one small practical step like tidying one corner of your desk. Neither needs to be impressive to count.",
+    "source": "Own words inspired by public behavioural activation guides"
+  },
+  {
+    "id": "activation-body-care",
+    "tags": ["low_mood", "stress", "routine"],
+    "title": "Basic Body Check",
+    "body": "Emotional exhaustion hits harder when your body is running on empty. Gently check three basics: have you had water recently, eaten something simple, or stepped away from your screen for five minutes? Tending to one physical need is a real form of care.",
+    "source": "Own words based on public self-care leaflets"
+  },
+  {
+    "id": "reframe-friend-lens",
+    "tags": ["self_criticism", "low_mood", "anxiety", "exam"],
+    "title": "Talking to Yourself Like a Friend",
+    "body": "Notice the harsh sentence running through your mind and ask: if a close friend came to me feeling this exact way, what would I say to them? Most of us speak with far more patience to others than to ourselves. Try offering yourself even half of that kindness right now.",
+    "source": "Own words inspired by public self-compassion & CBT leaflets"
+  },
+  {
+    "id": "reframe-fact-vs-fear",
+    "tags": ["anxiety", "exam", "overwhelm", "reframe"],
+    "title": "Separating Facts from Worst-Case Stories",
+    "body": "Anxious minds treat worst-case predictions like guarantees. Draw a quiet line between what is definitely happening right now and what your fear is guessing might happen next. Responding to today's concrete step is much gentler than fighting ten imaginary futures.",
+    "source": "Own words inspired by WHO / NHS CBT self-help concepts"
+  },
+  {
+    "id": "reframe-all-or-nothing",
+    "tags": ["exam", "self_criticism", "low_mood", "reframe"],
+    "title": "Softening All-or-Nothing Thinking",
+    "body": "Thoughts like 'I ruined everything' or 'I always fail' leave zero room for grey areas. Ask what a slightly fairer, middle-ground sentence could look like—for example, 'Today went badly, and I still have room to learn or try again.' A balanced thought doesn't have to be fake positivity.",
+    "source": "Own words inspired by public cognitive reframing materials"
+  },
+  {
+    "id": "reframe-worry-window",
+    "tags": ["anxiety", "overwhelm", "exam", "reframe"],
+    "title": "Setting a 10-Minute Worry Window",
+    "body": "Instead of wrestling anxious thoughts all day, pick a specific 10-minute slot—say 5:30 PM—to sit with them on purpose. Outside that window, gently remind yourself, 'I'll look at this at 5:30,' and return to what is right in front of you.",
+    "source": "Own words inspired by public NHS anxiety self-help"
+  },
+  {
+    "id": "compassion-hand-heart",
+    "tags": ["self_criticism", "low_mood", "childhood", "compassion"],
+    "title": "Warmth Pause for Hard Moments",
+    "body": "Place a hand gently over your chest or hold your own hands together for a breath. Quietly acknowledge, 'This hurts right now, and a lot of people struggle with this too.' Naming pain without attacking yourself takes away a layer of extra suffering.",
+    "source": "Own words inspired by public self-compassion guides"
+  },
+  {
+    "id": "compassion-permission-rest",
+    "tags": ["exam", "burnout", "self_criticism", "compassion"],
+    "title": "Rest Without Earning It First",
+    "body": "Many students feel guilty whenever they pause, as if rest is only allowed after perfection. In reality, your mind processes information and recovers during short breaks, not during nonstop panic. Taking a real 15-minute break helps you show up steadier afterward.",
+    "source": "Own words based on student stress & burnout support"
+  },
+  {
+    "id": "exam-chunking",
+    "tags": ["exam", "overwhelm", "stress", "routine"],
+    "title": "Shrinking Exam Overwhelm to One Block",
+    "body": "Staring at an entire syllabus guarantees panic. Pick just one topic small enough for a 25-minute block, hide the rest of the books out of sight, and take a 5-minute stretch when the timer ends. Progress happens one quiet block at a time.",
+    "source": "Own words based on student study-stress techniques"
+  },
+  {
+    "id": "exam-physical-tension",
+    "tags": ["exam", "anxiety", "panic"],
+    "title": "Releasing Shoulder and Jaw Tension",
+    "body": "Under pressure, we often clench our jaw and hike our shoulders toward our ears without noticing. Gently drop your shoulders, unclench your teeth, and roll your neck slowly from side to side. If chest tightness or breathlessness keeps persisting physically, checking in with a doctor is always a wise step.",
+    "source": "Own words inspired by public stress-management guides"
+  },
+  {
+    "id": "exam-comparison-trap",
+    "tags": ["exam", "self_criticism", "loneliness"],
+    "title": "Stepping Out of Marks & Peer Comparison",
+    "body": "Hearing how much others claim to have studied can make your chest sink fast. Everyone's pace, sleep, and home environment are different, and loud confidence rarely reflects how someone actually feels inside. Anchor back to your own next honest hour.",
+    "source": "Own words tailored for student pressures"
+  },
+  {
+    "id": "boundaries-saying-no",
+    "tags": ["family", "conflict", "boundaries", "stress"],
+    "title": "Setting a Small, Calm Boundary",
+    "body": "A boundary does not have to be an argument; it can be one calm sentence about what you need right now, like 'I need half an hour to cool down before we talk about this.' Protecting a little breathing room helps you respond instead of exploding or shutting down.",
+    "source": "Own words based on interpersonal boundary skills"
+  },
+  {
+    "id": "boundaries-family-expectations",
+    "tags": ["family", "conflict", "exam", "boundaries"],
+    "title": "Handling Heavy Family Expectations",
+    "body": "When family expectations feel suffocating, it is natural to feel torn between love, guilt, and wanting space to breathe. Remind yourself that caring about your family does not mean you have to carry every hope alone without support. Having one safe person outside home who hears your side can relieve huge pressure.",
+    "source": "Own words tailored for young adults in India"
+  },
+  {
+    "id": "boundaries-digital-break",
+    "tags": ["overwhelm", "anxiety", "loneliness", "boundaries"],
+    "title": "Muting Feeds That Drain You",
+    "body": "Late-night doomscrolling or watching curated highlight reels often leaves you feeling lonelier or behind in life. Muting a few stressful accounts or leaving your phone outside reach for one hour gives your mind room to settle.",
+    "source": "Own words based on digital well-being habits"
+  },
+  {
+    "id": "connection-reaching-out",
+    "tags": ["loneliness", "low_mood", "connection"],
+    "title": "Low-Pressure Reach Out",
+    "body": "When you feel isolated, opening up about everything at once feels terrifying. Instead, send a simple text to a friend or relative like, 'Hey, today's been a bit rough—free for a quick chat or chai later?' You do not need a dramatic speech to ask for company.",
+    "source": "Own words inspired by public mental well-being guidance"
+  },
+  {
+    "id": "connection-trusted-person",
+    "tags": ["loneliness", "childhood", "family", "connection"],
+    "title": "Choosing One Safe Listener",
+    "body": "Not everyone in your life knows how to listen without lecturing, and that can make you want to hide everything. Think of just one person—a sibling, friend, mentor, or college counsellor—who usually listens without judging. Sharing even ten percent of what you carry with one steady person makes a difference.",
+    "source": "Own words based on supportive communication skills"
+  },
+  {
+    "id": "connection-campus-community",
+    "tags": ["loneliness", "exam", "connection"],
+    "title": "Low-Stakes Shared Spaces",
+    "body": "Loneliness can make you want to lock the door, yet being quietly around people—studying in a library, walking in a park, or sitting in a common area—reminds your nervous system you are part of a wider world, even before you feel ready to talk much.",
+    "source": "Own words based on student well-being practices"
+  },
+  {
+    "id": "trauma-pacing-safety",
+    "tags": ["childhood", "trauma", "grounding"],
+    "title": "Staying Safe Without Reliving Memories",
+    "body": "When painful childhood memories come up, you never have to force yourself to retell or relive every detail to heal. Keeping your focus on whether you are physically safe right now—and taking slow pauses whenever things feel heavy—protects your nervous system.",
+    "source": "Own words based on trauma-informed stabilisation basics"
+  },
+  {
+    "id": "trauma-inner-safety-kit",
+    "tags": ["childhood", "trauma", "sleep", "grounding"],
+    "title": "Building a Nighttime Comfort Routine",
+    "body": "Difficult memories from childhood often show up louder at night when everything goes quiet. Keeping a soft light on, playing familiar calm music, holding a warm pillow, and reminding yourself 'I am older now and safe in my room' can soften that fear.",
+    "source": "Own words based on trauma-informed sleep & grounding care"
+  },
+  {
+    "id": "trauma-no-self-blame",
+    "tags": ["childhood", "trauma", "self_criticism"],
+    "title": "What Happened Was Not Your Fault",
+    "body": "Children often blame themselves when adults around them are harsh, violent, or neglectful because a child tries to make sense of the home they live in. Carrying hurt into adulthood does not mean you are broken—it means you adapted to survive something unfair.",
+    "source": "Own words based on trauma-informed psychoeducation"
+  },
+  {
+    "id": "trauma-professional-pacing",
+    "tags": ["childhood", "trauma", "therapy"],
+    "title": "Working Through Past Hurt at Your Pace",
+    "body": "Because childhood trauma sits deep in how we feel safe and trust others, unpacking it works best with a trained, trauma-informed counsellor who goes at your pace. You deserve steady human support where you stay in control of what and when you share.",
+    "source": "Own words based on public trauma-support guidance"
+  },
+  {
+    "id": "therapy-what-to-expect",
+    "tags": ["therapy", "low_mood", "anxiety", "childhood"],
+    "title": "What a First Counselling Session Is Like",
+    "body": "A first session with a counsellor is mostly a gentle conversation to understand what brought you in and whether you feel comfortable with them. You are never forced to tell your whole life story on day one, and it is completely okay to ask how they work or switch if the fit doesn't feel right.",
+    "source": "Own words based on public NIMH / NHS therapy guides"
+  },
+  {
+    "id": "therapy-finding-india",
+    "tags": ["therapy", "family", "exam", "low_mood"],
+    "title": "Finding Affordable Support in India",
+    "body": "In India, you can start with free 24x7 guidance through Tele-MANAS (14416), your college or university counselling cell, or reputable low-cost directories and sliding-scale clinics run by qualified clinical psychologists (RCI-registered) or psychiatrists. Starting with one brief call or inquiry counts as a real step.",
+    "source": "Own words referencing public Indian support options"
+  },
+  {
+    "id": "therapy-when-physical-symptoms",
+    "tags": ["anxiety", "panic", "sleep", "therapy"],
+    "title": "Checking Persistent Physical Symptoms",
+    "body": "Stress and anxiety can cause real physical feelings like chest tightness, dizziness, stomach trouble, or long-lasting sleep loss. Grounding helps in the moment, and seeing a general doctor ensures nothing medical is missed while getting the right care.",
+    "source": "Own words based on public medical-safety guidance"
+  },
+  {
+    "id": "anger-pause-cooling",
+    "tags": ["anger", "conflict", "family", "grounding"],
+    "title": "The 90-Second Anger Pause",
+    "body": "When frustration flares up during an argument, stepping into another room, drinking cold water, and waiting 90 seconds before replying lets the sharpest wave pass. You can still return to the conversation once your voice and hands feel steadier.",
+    "source": "Own words based on emotion-regulation basics"
+  },
+  {
+    "id": "grief-allowing-waves",
+    "tags": ["low_mood", "loneliness", "grief"],
+    "title": "Taking Heavy Feelings in Waves",
+    "body": "Sadness and loss rarely move in a straight line—some hours feel manageable and the next wave catches you off guard. Letting yourself feel sad without demanding an instant fix gives your mind room to breathe.",
+    "source": "Own words inspired by public bereavement & mood leaflets"
+  },
+  {
+    "id": "routine-morning-sunlight",
+    "tags": ["low_mood", "sleep", "routine"],
+    "title": "Ten Minutes Outside or Near a Window",
+    "body": "Stepping onto a balcony, terrace, or footpath for ten minutes of daylight and fresh air gently nudges energy and mood without requiring intense exercise. Even sitting quietly with morning light on your face counts.",
+    "source": "Own words based on public lifestyle & mood advice"
+  },
+  {
+    "id": "routine-gentle-movement",
+    "tags": ["stress", "anxiety", "low_mood", "routine"],
+    "title": "Shaking Off Built-Up Stress Energy",
+    "body": "Worry leaves adrenaline sitting in your muscles. A brisk 10-minute walk, stretching your arms overhead, or walking up and down stairs helps your body burn off that trapped tension so your mind feels clearer afterward.",
+    "source": "Own words inspired by public NHS movement & mood guides"
+  },
+  {
+    "id": "minor-trusted-adult",
+    "tags": ["minor", "family", "exam", "childhood"],
+    "title": "Involving a Safe Adult When You're Young",
+    "body": "When you are under 18, carrying intense stress, home conflict, or fear alone is far too much for one person. Think of a safe adult—a school counsellor, trusted teacher, aunt, uncle, or parent—who can stand beside you and help arrange real support.",
+    "source": "Own words based on youth safeguarding principles"
+  }
+]
